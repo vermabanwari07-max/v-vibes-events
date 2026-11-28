@@ -154,6 +154,21 @@ export function EnquiryForm({
           sourcePage,
         }),
       });
+      if (res.status === 404 || res.status === 405) {
+        const waText = `Hello V Vibes Events & Services, I would like to enquire for ${eventType}.\nName: ${name}\nMobile: ${mobile}\nEmail: ${email}\nDate: ${eventDate || "Flexible"}\nGuests: ${guestCount || "TBD"}\nLocation: ${eventLocation}\nServices: ${combinedServices}\nBudget: ${budget}\nNotes: ${message}`;
+        window.open(
+          `https://wa.me/${whatsappNumber.replace(/[^\d]/g, "")}?text=${encodeURIComponent(waText)}`,
+          "_blank",
+          "noopener,noreferrer"
+        );
+        setResult({
+          referenceCode: "WHATSAPP-DIRECT",
+          emailAckStatus: "forwarded via WhatsApp",
+        });
+        setErrors({});
+        setSubmitting(false);
+        return;
+      }
       const data = await res.json();
       if (!res.ok) {
         setFormError(data.error || "Unable to submit enquiry. Please check your entries.");

@@ -141,6 +141,18 @@ export function VendorPortalClient({
           description: description.trim(),
         }),
       });
+      if (res.status === 404 || res.status === 405) {
+        const waText = `Vendor Registration — V Vibes Events & Services\nBusiness: ${businessName}\nOwner: ${ownerName}\nCategory: ${category}\nCity: ${city}\nMobile: ${mobile}\nServices: ${servicesOffered}`;
+        window.open(
+          `https://wa.me/919314429277?text=${encodeURIComponent(waText)}`,
+          "_blank",
+          "noopener,noreferrer"
+        );
+        setSubmittedSuccess(true);
+        setErrors({});
+        setSubmitting(false);
+        return;
+      }
       const data = await res.json();
       if (!res.ok) {
         setFormError(data.error || "Unable to submit registration. Please verify fields.");
