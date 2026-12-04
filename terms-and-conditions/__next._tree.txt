@@ -1,0 +1,7 @@
+:HL["/v-vibes-events/_next/static/chunks/0jzdiai53ar1x.css","style"]
+:HL["/v-vibes-events/_next/static/media/6f3ab718e3727c1a-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/v-vibes-events/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/v-vibes-events/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"terms-and-conditions","h":64,"c":"$Q2"}]]
+0:{"b":"2lGRxX2CWHO98PaequQm-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <rect width="400" height="480" fill="#141210"/>
+  <rect x="16" y="16" width="368" height="448" stroke="#C9A962" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="200" cy="175" r="64" fill="#1E1B18" stroke="#C9A962" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M96 384C96 324.353 142.562 276 200 276C257.438 276 304 324.353 304 384" fill="#1E1B18" stroke="#C9A962" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="200" y="428" text-anchor="middle" fill="#C9A962" font-family="Georgia, serif" font-size="14" letter-spacing="3">LEADERSHIP PLACEHOLDER</text>
+</svg>
