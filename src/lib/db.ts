@@ -103,7 +103,7 @@ const DEFAULT_SITE_SETTINGS: SiteSettingsMap = {
   mobile_primary: "9314429277",
   mobile_secondary: "8696948897",
   whatsapp_number: "919314429277",
-  email: "info@vvibesevents.com",
+  email: "myvelvetvibes01@gmail.com",
   location: "Jaipur, Rajasthan, India.",
   address: "Jaipur, Rajasthan, India",
   hero_headline: "WE CREATE MOMENTS. YOU CREATE MEMORIES.",
@@ -246,7 +246,7 @@ function initSchema(db: DatabaseSync) {
 function seedInitialData(db: DatabaseSync) {
   const adminCount = (db.prepare("SELECT COUNT(*) as c FROM admin_users").get() as { c: number }).c;
   if (adminCount === 0) {
-    const defaultEmail = (process.env.ADMIN_DEFAULT_EMAIL || "admin@vvibesevents.com").trim().toLowerCase();
+    const defaultEmail = (process.env.ADMIN_DEFAULT_EMAIL || "myvelvetvibes01@gmail.com").trim().toLowerCase();
     const defaultPassword = process.env.ADMIN_DEFAULT_PASSWORD || "VVibes@2026!Admin";
     db.prepare(
       "INSERT INTO admin_users (email, name, role, password_hash) VALUES (?, ?, ?, ?)"
@@ -272,7 +272,7 @@ function seedInitialData(db: DatabaseSync) {
       "Placeholder profile — update via the Admin Dashboard with the owner's actual name, photograph, biography, and direct contact details.",
       "/images/owner-placeholder.svg",
       "0141-4014373",
-      "info@vvibesevents.com",
+      "myvelvetvibes01@gmail.com",
       "919314429277",
       1
     );
@@ -282,7 +282,7 @@ function seedInitialData(db: DatabaseSync) {
       "Placeholder profile — update via the Admin Dashboard with the partner's actual name, photograph, designation, and direct contact details.",
       "/images/owner-placeholder.svg",
       "9314429277",
-      "info@vvibesevents.com",
+      "myvelvetvibes01@gmail.com",
       "918696948897",
       2
     );
@@ -452,7 +452,7 @@ function seedInitialData(db: DatabaseSync) {
       "Booking Desk",
       "9314429277",
       "919314429277",
-      "partners@vvibesevents.com",
+      "myvelvetvibes01@gmail.com",
       "Jaipur",
       "Amer Road, Jaipur, Rajasthan",
       "Banquet Halls & Hotels",
@@ -470,7 +470,7 @@ function seedInitialData(db: DatabaseSync) {
       "Ensemble Coordinator",
       "8696948897",
       "918696948897",
-      "partners@vvibesevents.com",
+      "myvelvetvibes01@gmail.com",
       "Jaipur",
       "C-Scheme, Jaipur, Rajasthan",
       "Ghazal Artists",
@@ -488,7 +488,7 @@ function seedInitialData(db: DatabaseSync) {
       "Lead Production",
       "0141-4014373",
       "919314429277",
-      "partners@vvibesevents.com",
+      "myvelvetvibes01@gmail.com",
       "Jaipur",
       "Mansarovar, Jaipur, Rajasthan",
       "Decorators",

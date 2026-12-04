@@ -29,10 +29,17 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"
+).replace(/\/+$/, "");
+
+const OG_TITLE = "V Vibes Events & Services";
+const OG_DESCRIPTION =
+  "We bring your celebrations to life! From stunning event planning and management to unforgettable experiences, we make every occasion special with creativity, elegance, and perfection. Let's make your moments memorable!";
+const OG_IMAGE_URL = `${SITE_URL}/images/service-venue.jpg`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL(`${SITE_URL}/`),
   title: {
     default: "V Vibes Events & Services | Event Management Company in Jaipur",
     template: "%s | V Vibes Events & Services",
@@ -52,14 +59,30 @@ export const metadata: Metadata = {
     "Banquet Hall Booking Jaipur",
     "Complete Event Management Services",
   ],
+  alternates: {
+    canonical: "./",
+  },
   openGraph: {
-    title: "V Vibes Events & Services — Creating Experiences. Building Memories.",
-    description:
-      "From Dream Weddings to Grand Celebrations, Corporate Events to Private Parties – Complete Event Solutions Under One Roof in Jaipur, Rajasthan.",
+    title: OG_TITLE,
+    description: OG_DESCRIPTION,
+    url: `${SITE_URL}/`,
     type: "website",
     locale: "en_IN",
     siteName: "V Vibes Events & Services",
-    images: ["/images/event-wedding.jpg"],
+    images: [
+      {
+        url: OG_IMAGE_URL,
+        width: 1376,
+        height: 768,
+        alt: "V Vibes Events & Services",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: OG_TITLE,
+    description: OG_DESCRIPTION,
+    images: [OG_IMAGE_URL],
   },
 };
 
@@ -85,7 +108,7 @@ export default function RootLayout({
       settings.mobile_primary || "9314429277",
       settings.mobile_secondary || "8696948897",
     ],
-    email: settings.email || "info@vvibesevents.com",
+    email: settings.email || "myvelvetvibes01@gmail.com",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Jaipur",

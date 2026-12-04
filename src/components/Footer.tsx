@@ -33,7 +33,7 @@ export function Footer({ settings }: FooterProps) {
   const officePhone = settings.office_phone || "0141-4014373";
   const mobile1 = settings.mobile_primary || "9314429277";
   const mobile2 = settings.mobile_secondary || "8696948897";
-  const email = settings.email || "info@vvibesevents.com";
+  const email = settings.email || "myvelvetvibes01@gmail.com";
   const location = settings.location || "Jaipur, Rajasthan, India.";
 
   return (
@@ -158,7 +158,7 @@ export function Footer({ settings }: FooterProps) {
                 <Mail className="h-4 w-4 shrink-0 text-[#C9A962]" aria-hidden="true" />
                 <a
                   href={`mailto:${email}`}
-                  className="font-medium text-[#FAF8F5] hover:text-[#E8D08B]"
+                  className="min-w-0 break-all py-1 font-medium text-[#FAF8F5] hover:text-[#E8D08B]"
                 >
                   {email}
                 </a>

@@ -3,6 +3,10 @@ import path from "node:path";
 
 const root = process.cwd();
 const BASE_PATH = "/v-vibes-events";
+const PAGES_SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  `https://vermabanwari07-max.github.io${BASE_PATH}`
+).replace(/\/+$/, "");
 
 // 1. Update next.config.ts for static export with basePath
 const nextConfigContent = `import type { NextConfig } from "next";
@@ -38,6 +42,7 @@ function walk(dir) {
       let text = fs.readFileSync(full, "utf8");
       const updated = text
         .replaceAll('export const dynamic = "force-dynamic";', 'export const dynamic = "force-static";')
+        .replaceAll('"http://localhost:3000"', `"${PAGES_SITE_URL}"`)
         .replaceAll('"/images/', `"${BASE_PATH}/images/`)
         .replaceAll("'/images/", `'${BASE_PATH}/images/`)
         .replaceAll('"/videos/', `"${BASE_PATH}/videos/`)
@@ -62,5 +67,12 @@ for (const seoFile of ["src/app/sitemap.ts", "src/app/robots.ts"]) {
     }
   }
 }
+
+// 5. Ensure production export build uses the GitHub Pages URL even if .env.local sets localhost
+fs.writeFileSync(
+  path.join(root, ".env.production.local"),
+  `NEXT_PUBLIC_SITE_URL=${PAGES_SITE_URL}\n`,
+  "utf8"
+);
 
 console.log("Prepared project for GitHub Pages static export.");

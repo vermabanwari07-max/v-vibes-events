@@ -85,7 +85,7 @@ export default function AdminLoginPage() {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@vvibesevents.com"
+              placeholder="myvelvetvibes01@gmail.com"
               className="min-h-11 w-full rounded-lg border border-[#C9A962]/30 bg-[#0A0908] px-3.5 py-2.5 text-sm text-[#FAF8F5] focus:border-[#D4AF37] focus:outline-none"
             />
           </div>

@@ -26,7 +26,7 @@ export default function ContactPage() {
   const officePhone = settings.office_phone || "0141-4014373";
   const mobile1 = settings.mobile_primary || "9314429277";
   const mobile2 = settings.mobile_secondary || "8696948897";
-  const email = settings.email || "info@vvibesevents.com";
+  const email = settings.email || "myvelvetvibes01@gmail.com";
   const location = settings.location || "Jaipur, Rajasthan, India.";
   const whatsapp = settings.whatsapp_number || "919314429277";
   const mapUrl =
@@ -108,13 +108,13 @@ export default function ContactPage() {
 
                 <div className="flex items-start gap-3.5">
                   <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#D4AF37]" aria-hidden="true" />
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs uppercase tracking-wider text-[#A8A29E]">
                       Email Enquiry
                     </p>
                     <a
                       href={`mailto:${email}`}
-                      className="text-base font-semibold text-[#FAF8F5] hover:text-[#E8D08B]"
+                      className="inline-block break-all py-1 text-base font-semibold text-[#FAF8F5] hover:text-[#E8D08B]"
                     >
                       {email}
                     </a>

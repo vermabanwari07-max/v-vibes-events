@@ -50,7 +50,7 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p className="mt-2">
               To update or delete your submitted enquiry or vendor profile, please
-              call 0141-4014373 / 9314429277 or email info@vvibesevents.com.
+              call 0141-4014373 / 9314429277 or email myvelvetvibes01@gmail.com.
             </p>
           </section>
         </div>
